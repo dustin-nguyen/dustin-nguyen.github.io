@@ -10,6 +10,7 @@ export const PROFILE_DATA: ProfileData = {
   navLinks: [
     { name: "Brief", href: "#brief" },
     { name: "About", href: "#about" },
+    { name: "Shipped UI", href: "#shipped" },
     { name: "Experience", href: "#experience" },
     { name: "Education", href: "#education" },
     { name: "Tools", href: "#tools" },
@@ -86,16 +87,6 @@ export const PROFILE_DATA: ProfileData = {
           "LeakCanary",
         ],
         logoUrl: "assets/walmart-logo.svg",
-        screenshots: [
-          "assets/walmart/pickup_exp.png",
-          "assets/walmart/all_seller_grid.png",
-          "assets/walmart/extra_saving_search.png",
-          "assets/walmart/lmp_banner.png",
-          "assets/walmart/lmp_faq.png",
-          "assets/walmart/other_condition_bottomsheet.png",
-          "assets/walmart/seller_carouselv2.png",
-          "assets/walmart/topHighLight.png",
-        ],
       },
       {
         id: "exp-walmart-lead",

@@ -98,10 +98,10 @@ const Hero: React.FC = () => {
                   ))}
                 </dl>
                 <a
-                  href="#experience"
+                  href="#shipped"
                   className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-white underline decoration-accent/70 underline-offset-4 transition-colors hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
                 >
-                  Read the engineering work
+                  See the shipped screens
                   <ArrowDownRight size={16} aria-hidden="true" />
                 </a>
               </div>

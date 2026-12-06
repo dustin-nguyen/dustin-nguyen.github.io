@@ -14,7 +14,7 @@ const Navbar: React.FC = () => {
   }, []);
 
   const closeMenu = () => setIsOpen(false);
-  const navItems = PROFILE_DATA.navLinks.filter(({ name }) => ['Experience', 'Projects', 'About'].includes(name));
+  const navItems = PROFILE_DATA.navLinks.filter(({ name }) => ['About', 'Shipped UI', 'Experience', 'Projects'].includes(name));
 
   return (
     <nav className={`fixed top-0 z-50 w-full border-b border-white/10 transition-colors duration-300 ${scrolled ? 'bg-primary/95 backdrop-blur-md' : 'bg-primary/75 backdrop-blur-sm'}`} aria-label="Main navigation">

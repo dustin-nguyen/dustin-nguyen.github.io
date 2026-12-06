@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Experience from './components/Experience';
+import ShippedScreens from './components/ShippedScreens';
 import Education from './components/Education';
 import Tools from './components/Tools';
 import Projects from './components/Projects';
@@ -19,6 +20,7 @@ const App: React.FC = () => {
       <main className="flex flex-col w-full z-10 relative">
         <Hero />
         <About />
+        <ShippedScreens />
         <Experience />
         <Education />
         <Tools />

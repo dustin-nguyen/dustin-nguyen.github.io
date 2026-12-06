@@ -13,7 +13,6 @@ export interface ExperienceItem {
   technologies: string[];
   badge?: string;         // e.g. "Interim leadership"
   logoUrl?: string;
-  screenshots?: string[];
 }
 
 export interface EducationItem {
