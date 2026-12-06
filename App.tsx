@@ -2,7 +2,6 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import FitCheck from './components/FitCheck';
 import About from './components/About';
 import Experience from './components/Experience';
 import Education from './components/Education';
@@ -11,6 +10,7 @@ import Projects from './components/Projects';
 import Skills from './components/Skills';
 import Contact from './components/Contact';
 import StickyHireCTA from './components/StickyHireCTA';
+import HiringBrief from './components/HiringBrief';
 
 const App: React.FC = () => {
   return (
@@ -18,7 +18,6 @@ const App: React.FC = () => {
       <Navbar />
       <main className="flex flex-col w-full z-10 relative">
         <Hero />
-        <FitCheck />
         <About />
         <Experience />
         <Education />
@@ -28,6 +27,7 @@ const App: React.FC = () => {
         <Contact />
       </main>
       <StickyHireCTA />
+      <HiringBrief />
     </div>
   );
 };

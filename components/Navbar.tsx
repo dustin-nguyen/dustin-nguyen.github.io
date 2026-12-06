@@ -14,7 +14,7 @@ const Navbar: React.FC = () => {
   }, []);
 
   const closeMenu = () => setIsOpen(false);
-  const navItems = PROFILE_DATA.navLinks.filter(({ name }) => ['Fit check', 'Experience', 'Projects', 'About'].includes(name));
+  const navItems = PROFILE_DATA.navLinks.filter(({ name }) => ['Experience', 'Projects', 'About'].includes(name));
 
   return (
     <nav className={`fixed top-0 z-50 w-full border-b border-white/10 transition-colors duration-300 ${scrolled ? 'bg-primary/95 backdrop-blur-md' : 'bg-primary/75 backdrop-blur-sm'}`} aria-label="Main navigation">
@@ -35,7 +35,10 @@ const Navbar: React.FC = () => {
           <a href={PROFILE_DATA.hero.resumeUrl} className="text-sm font-medium text-muted transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
             Resume
           </a>
-          <a href={`mailto:${PROFILE_DATA.contact.email}`} className="rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+          <a href="#brief" className="rounded-full border border-white/20 px-4 py-2 text-sm font-semibold text-white transition-colors hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+            60-sec brief
+          </a>
+          <a href="#contact" className="rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
             Contact
           </a>
         </div>
@@ -61,7 +64,7 @@ const Navbar: React.FC = () => {
               </a>
             ))}
             <a href={PROFILE_DATA.hero.resumeUrl} onClick={closeMenu} className="border-b border-white/10 py-3 text-base font-medium text-white transition-colors hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">Resume</a>
-            <a href={`mailto:${PROFILE_DATA.contact.email}`} onClick={closeMenu} className="mt-4 rounded-full bg-accent px-5 py-3 text-center font-semibold text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Email Duc</a>
+            <a href="#contact" onClick={closeMenu} className="mt-4 rounded-full bg-accent px-5 py-3 text-center font-semibold text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Email Duc</a>
           </div>
         </div>
       )}

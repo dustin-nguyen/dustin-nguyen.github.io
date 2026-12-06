@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { ArrowDownRight, Download, Github, Linkedin, MoveUpRight, ScanSearch } from 'lucide-react';
+import { ArrowDownRight, Download, Github, Linkedin, MoveUpRight, Zap } from 'lucide-react';
 import { PROFILE_DATA } from '../constants';
 
 const releaseSignals = [
@@ -50,9 +50,9 @@ const Hero: React.FC = () => {
                 Start a conversation
                 <MoveUpRight size={18} aria-hidden="true" />
               </a>
-              <a href="#fit" className="inline-flex min-h-12 items-center gap-3 rounded-full border border-white/20 px-6 py-3.5 font-semibold text-white transition-colors hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
-                Check your role fit
-                <ScanSearch size={18} aria-hidden="true" />
+              <a href="#brief" className="inline-flex min-h-12 items-center gap-3 rounded-full border border-white/20 px-6 py-3.5 font-semibold text-white transition-colors hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                Read the 60-second brief
+                <Zap size={18} aria-hidden="true" />
               </a>
             </motion.div>
 

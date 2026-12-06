@@ -9,8 +9,10 @@ const StickyHireCTA: React.FC = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      // Show after scrolling past 80% of the viewport height (past the hero)
-      setVisible(window.scrollY > window.innerHeight * 0.8);
+      // Show past the hero. Hide at the contact section, which has the same actions.
+      const contact = document.getElementById('contact');
+      const atContact = contact ? contact.getBoundingClientRect().top < window.innerHeight * 0.75 : false;
+      setVisible(window.scrollY > window.innerHeight * 0.8 && !atContact);
     };
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
@@ -37,11 +39,18 @@ const StickyHireCTA: React.FC = () => {
                 </span>
                 <p className="text-sm font-medium text-white sm:text-base">
                   <span className="hidden sm:inline">Open to new opportunities — </span>
-                  <span className="sm:hidden">Available — </span>
-                  <span className="text-muted">let's talk.</span>
+                  <span className="hidden sm:inline text-muted">let's talk.</span>
+                  <span className="whitespace-nowrap sm:hidden">Open to roles</span>
                 </p>
               </div>
               <div className="flex items-center gap-2">
+                <a
+                  href="#brief"
+                  className="inline-flex items-center rounded-full border border-white/20 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+                >
+                  <span className="hidden sm:inline">60-sec brief</span>
+                  <span className="sm:hidden">Brief</span>
+                </a>
                 <a
                   href={`mailto:${PROFILE_DATA.contact.email}`}
                   className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
@@ -53,7 +62,7 @@ const StickyHireCTA: React.FC = () => {
                 </a>
                 <button
                   onClick={() => setDismissed(true)}
-                  className="rounded-full p-2 text-muted transition-colors hover:text-white"
+                  className="rounded-full p-2 text-muted transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
                   aria-label="Dismiss"
                 >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 4l8 8M12 4l-8 8" /></svg>
