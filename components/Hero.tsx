@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { ArrowDownRight, Download, Github, Linkedin, MoveUpRight } from 'lucide-react';
+import { ArrowDownRight, Download, Github, Linkedin, MoveUpRight, ScanSearch } from 'lucide-react';
 import { PROFILE_DATA } from '../constants';
 
 const releaseSignals = [
@@ -50,9 +50,9 @@ const Hero: React.FC = () => {
                 Start a conversation
                 <MoveUpRight size={18} aria-hidden="true" />
               </a>
-              <a href="#impact" className="inline-flex min-h-12 items-center gap-3 rounded-full border border-white/20 px-6 py-3.5 font-semibold text-white transition-colors hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
-                See the work behind the numbers
-                <ArrowDownRight size={18} aria-hidden="true" />
+              <a href="#fit" className="inline-flex min-h-12 items-center gap-3 rounded-full border border-white/20 px-6 py-3.5 font-semibold text-white transition-colors hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                Check your role fit
+                <ScanSearch size={18} aria-hidden="true" />
               </a>
             </motion.div>
 
@@ -91,10 +91,9 @@ const Hero: React.FC = () => {
                 </div>
                 <dl className="mt-4 grid grid-cols-3 divide-x divide-white/15">
                   {releaseSignals.map((signal, index) => (
-                    <div key={signal.label} className={index === 0 ? 'pr-3' : index === releaseSignals.length - 1 ? 'pl-3' : 'px-3'}>
-                      <dt className="sr-only">{signal.label}</dt>
+                    <div key={signal.label} className={`flex flex-col-reverse ${index === 0 ? 'pr-3' : index === releaseSignals.length - 1 ? 'pl-3' : 'px-3'}`}>
+                      <dt className="mt-2 text-xs leading-snug text-muted">{signal.label}</dt>
                       <dd className="font-display text-2xl font-semibold leading-none tracking-[-.03em] text-accent sm:text-3xl">{signal.value}</dd>
-                      <p className="mt-2 text-xs leading-snug text-muted">{signal.label}</p>
                     </div>
                   ))}
                 </dl>

@@ -8,6 +8,7 @@ import { ProfileData } from "./types";
 
 export const PROFILE_DATA: ProfileData = {
   navLinks: [
+    { name: "Fit check", href: "#fit" },
     { name: "About", href: "#about" },
     { name: "Experience", href: "#experience" },
     { name: "Education", href: "#education" },
