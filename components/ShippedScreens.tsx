@@ -200,13 +200,14 @@ const ShippedScreens: React.FC = () => {
               id="shipped-panel"
               role="tabpanel"
               aria-labelledby={`shipped-tab-${screen.id}`}
-              className="mx-auto w-full max-w-[300px] lg:max-w-[340px]"
+              className="mx-auto w-full max-w-[300px] select-none lg:max-w-[340px]"
             >
               <div className="relative rounded-[2.75rem] border border-white/15 bg-[#0a0b09] p-3 shadow-[0_40px_80px_-30px_rgba(196,243,107,0.35)]">
                 <div className="absolute left-1/2 top-5 z-20 h-4 w-4 -translate-x-1/2 rounded-full bg-black ring-1 ring-white/10" aria-hidden="true" />
                 <div className="relative aspect-[1008/2244] overflow-hidden rounded-[2.1rem] bg-white">
                   <AnimatePresence initial={false} custom={direction} mode="popLayout">
                     <motion.img
+                      draggable={false}
                       key={screen.id}
                       src={screen.image}
                       alt={`${screen.title} in the Walmart Android app. ${screen.detail}`}

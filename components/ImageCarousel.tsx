@@ -51,7 +51,7 @@ const ImageCarousel: React.FC<ImageCarouselProps> = ({ images }) => {
   if (!images || images.length === 0) return null;
 
   return (
-    <div className="mt-8 space-y-4 w-full max-w-full">
+    <div className="mt-8 space-y-4 w-full max-w-full select-none">
       <div className="flex items-center justify-between mb-2">
         <h4 className="text-sm font-semibold text-slate-400 tracking-wide">
           UI Screenshots 
@@ -106,7 +106,7 @@ const ImageCarousel: React.FC<ImageCarouselProps> = ({ images }) => {
                 openLightbox(idx);
               }}
             >
-              <img 
+              <img draggable={false} 
                 src={img} 
                 alt={`Screenshot ${idx + 1}`} 
                 className="w-full h-full object-cover"
