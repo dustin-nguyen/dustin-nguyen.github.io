@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Section from './Section';
 import { PROFILE_DATA } from '../constants';
 import { ExperienceItem } from '../types';
+import ImageCarousel from './ImageCarousel';
 import Reveal from './Reveal';
 
 interface JobCardProps {
@@ -88,6 +89,9 @@ const JobCard: React.FC<JobCardProps> = ({ job, index }) => {
                 </div>
               )}
 
+              {job.screenshots && job.screenshots.length > 0 && (
+                <ImageCarousel images={job.screenshots} />
+              )}
             </div>
           </div>
         </div>
