@@ -94,6 +94,7 @@ const ShippedScreens: React.FC = () => {
   }, [active, reduceMotion]);
 
   const select = (index: number, focus = false) => {
+    window.getSelection()?.removeAllRanges();
     const next = (index + SCREENS.length) % SCREENS.length;
     setDirection(next > active || (active === SCREENS.length - 1 && next === 0) ? 1 : -1);
     setActive(next);

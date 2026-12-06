@@ -13,10 +13,12 @@ const ImageCarousel: React.FC<ImageCarouselProps> = ({ images }) => {
   const scrollRef = useRef<HTMLDivElement>(null);
 
   const nextImage = () => {
+    window.getSelection()?.removeAllRanges();
     setCurrentIndex((prev) => (prev + 1) % images.length);
   };
 
   const prevImage = () => {
+    window.getSelection()?.removeAllRanges();
     setCurrentIndex((prev) => (prev - 1 + images.length) % images.length);
   };
 
