@@ -1,0 +1,24 @@
+# Duc Nguyen
+
+> Duc Nguyen (Dustin Nguyen) is a software engineer. Since December 2023 he has built Android marketplace features at Walmart Global Tech in Kotlin, Java, and GraphQL. He acted as Android tech lead from July 2026 to November 2026. He holds an M.S. in Software Engineering and a B.S. in Computer Engineering from Rutgers University.
+
+This site is a single-page portfolio. The resume file below is the most complete source of facts.
+
+## Main pages
+
+- [Portfolio](https://dustin-nguyen.github.io/): Single-page site with about, experience, tools, projects, skills, education, and contact sections.
+- [Resume (Markdown)](https://dustin-nguyen.github.io/assets/Duc-Resume.md): Full resume in plain text. Use this file first.
+- [Resume (PDF)](https://dustin-nguyen.github.io/assets/Duc-Resume.pdf): Same resume as a PDF.
+
+## Work and projects
+
+- [Bank Statement AI Converter](https://dustin-nguyen.github.io/bank-statement-to-excel-AI/): Web tool that converts a bank statement PDF into an Excel spreadsheet. Built with React, TypeScript, Vite, and Gemini.
+- [Bank Statement AI Converter source](https://github.com/dustin-nguyen/bank-statement-to-excel-AI): Source code for the tool.
+- [GitHub profile](https://github.com/dustin-nguyen): Public repositories.
+- [LinkedIn](https://www.linkedin.com/in/duchn/): Professional profile.
+
+## Optional
+
+- Experience: Walmart Global Tech (Android Developer, 2023 to present) and BMW of North America (Software Developer Intern, 2022 to 2023).
+- Skills: Kotlin, Java, Android SDK, MVVM, multi-module Gradle, GraphQL, server-driven UI, JUnit, YAML UI automation, Jenkins, AWS Lambda, React, Python.
+- Contact: ducnrg@gmail.com
